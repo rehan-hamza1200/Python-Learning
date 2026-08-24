@@ -1,5 +1,4 @@
-print("Data structures - Lists , Tuples & Set dictionaries")
-print("Difference between Lists , Tuples & Set dictionaries")
+#Data structures - Lists , Tuples & Set dictionaries
 
 # Mutable Data = Changeable Data
 # Immutable Data = UnChangeable Data
@@ -36,7 +35,6 @@ for fruit in fruits_1:
     print(fruit)
 
 
-
 #Tuples-() Ordered but Immutable(unchangeable) collection
 
 colors = ("Red" , "Green" , "Blue")
@@ -63,9 +61,9 @@ numbers = {1 , 2 , 3 , 4 , 5}
 print(numbers)
 
 # Adding or removing elements
-numbers.add(4)          # no dupliacte element in set
+numbers.add(4)             # no dupliacte element in set
 print(numbers)
-numbers.add(6)          # no dupliacte element in set
+numbers.add(6)             # no dupliacte element in set
 print(numbers)
 numbers.remove(4)          # remove element from set
 print(numbers)
@@ -78,7 +76,6 @@ myInfo = {
     "tech" : "cit",
     "age" : 20
 }
-
 print(myInfo)
 
 #Accessing elements
@@ -89,4 +86,5 @@ print(myInfo["age"])
 myInfo["name"] = "Rehan_Hamza" #Add
 myInfo["age"] = 21              #Update
 myInfo.pop("tech")              #Delete
+
 print(myInfo)
