@@ -1,23 +1,22 @@
-print("Operators - Arithmetic , Comparison , ")
-
-
 # Day 6 - Python Operators
-
 
 # 1. Arithmetic Operators
 a = 10
 b = 3
 
-print("Addition:", a + b)
-print("Subtraction:", a - b)
-print("Multiplication:", a * b)
-print("Division:", a / b)
-print("Floor Division:", a // b)
-print("Modulus:", a % b)
-print("Exponent:", a ** b)
+print("Arithmetic Operators")
+print("a = 10 , b = 3")
+print("a + b = ", a + b)
+print("a - b = ", a - b)
+print("a * b = ", a * b)
+print("a / b = ", a / b)
+print("a // b = ", a // b)
+print("a % b = ", a % b)
+print("a ** b", a ** b)
 
 
 # 2. Assignment Operators
+print("Assignment Operators")
 x = 10
 
 x += 5
@@ -34,18 +33,20 @@ print("After /= :", x)
 
 
 # 3. Comparison Operators
+print("Comparison Operators")
 num1 = 10
 num2 = 5
 
-print(num1 == num2)
-print(num1 != num2)
-print(num1 > num2)
-print(num1 < num2)
-print(num1 >= num2)
-print(num1 <= num2)
+print(num1 == num2)         #equal to
+print(num1 != num2)         #not equal to
+print(num1 > num2)          #greater than
+print(num1 < num2)          #less than
+print(num1 >= num2)         #greater than equal to    
+print(num1 <= num2)         #less than equal to
 
 
 # 4. Logical Operators
+print("Logical Operators")
 age = 20
 has_id = True
 
@@ -55,6 +56,7 @@ print(not has_id)
 
 
 # 5. Identity Operators
+print("Identity Operators")
 a = [1, 2, 3]
 b = a
 c = [1, 2, 3]
@@ -65,6 +67,7 @@ print(a is not c)
 
 
 # 6. Membership Operators
+print("Membership Operators")
 fruits = ["apple", "banana", "mango"]
 
 print("apple" in fruits)
@@ -73,6 +76,7 @@ print("orange" not in fruits)
 
 
 # 7. Operator Precedence
+print("Operator Precedence")
 result = 10 + 5 * 2
 
 print("Result:", result)
